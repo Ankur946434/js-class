@@ -1,0 +1,118 @@
+*{
+    background-color: black;
+    color: white;
+}
+
+
+.container{
+    display: flex;
+    gap: 20px;
+}
+.junjle_card{
+    width: 200px;
+    height: 300px;
+    padding: 20px;
+    background-color: antiquewhite;
+    position: relative;
+    top: 100px;
+    left: 200px;
+    border-radius: 10px;
+}
+.junjle_image{
+width: 200px;
+height: 150px;
+border-radius: 10px;
+}
+.junjle_card h5{
+    background-color: antiquewhite;
+   color: black;
+   padding:  0px 50px ;
+   margin: 2px;
+
+}
+.junjle_card h6{
+    margin: 10px;
+    background-color: antiquewhite;
+   color: black;
+}
+.button1{
+    width: 100px;
+    height: 30px;
+    position: relative;
+    left: 45px;
+    border-radius: 20px;
+    background-color: green;
+    
+}
+.deasert{
+     width: 200px;
+    height: 300px;
+    padding: 20px;
+    background-color: antiquewhite;
+    position: relative;
+    top: 80px;
+    left: 200px;
+    border-radius: 10px;
+    rotate: 2deg;
+}
+.deasert_image{
+    width: 200px;
+height: 150px;
+border-radius: 10px;
+}
+.deasert h5{
+    background-color: antiquewhite;
+   color: black;
+   padding:  0px 40px ;
+   margin: 2px;
+
+}
+.deasert h6{
+    margin: 10px;
+    background-color: antiquewhite;
+   color: black;
+}
+.button2{
+    width: 100px;
+    height: 30px;
+    position: relative;
+    left: 45px;
+    border-radius: 20px;
+    background-color: rgb(216, 144, 8);
+}
+.mountain{
+     width: 200px;
+    height: 300px;
+    padding: 20px;
+    background-color: antiquewhite;
+    position: relative;
+    top: 100px;
+    left: 200px;
+    border-radius: 10px;
+    
+}
+.mountain_image{
+    width: 200px;
+height: 150px;
+border-radius: 10px;
+}
+.mountain h5{
+    background-color: antiquewhite;
+   color: black;
+   padding:  0px 40px ;
+   margin: 2px;
+
+}
+.mountain h6{
+    margin: 10px;
+    background-color: antiquewhite;
+   color: black;
+}
+.button3{
+    width: 100px;
+    height: 30px;
+    position: relative;
+    left: 45px;
+    border-radius: 20px;
+    background-color: aqua;
+}

@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    text-align: center;
+    font-weight: bolder;
+    color: rgb(180, 127, 29);
+    font-size: large;
+}
+
+.header>div {
+    text-align: center;
+    color: black;
+}
+
+.content {
+    display: flex;
+}
+
+.para1 {
+
+    padding: 20px;
+    width: 290px;
+    height: 30vh;
+}
+
+h4 {
+    position: relative;
+    font-size: 20px;
+    padding: 10px;
+    margin: 0px;
+    left: 20px;
+    text-align: end;
+}
+
+h6 {
+    margin: 0px;
+    font-size: 15px;
+
+
+    text-align: end;
+}
+
+.center_photo {
+    position: relative;
+    left: 140px;
+    top: 100px;
+    border-radius: 50%;
+
+}
+
+.para1_Image {
+    position: relative;
+    left: 10px;
+    top: 50px;
+}
+
+.para1box {
+    display: flex;
+
+}

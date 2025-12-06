@@ -1,0 +1,139 @@
+/*.container{
+    display: flex;
+    background-color: black;
+}*/
+
+
+@import url('https://fonts.googleapis.com/css2?family=Nova+Round&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.left{
+    width: 25vw;
+    padding: 10px;
+}
+.right{
+    width: 75vw;
+    margin: 15px 0px;
+    position: relative;
+}
+.body{
+    
+    background-color: black;
+    color: white;
+}
+.home ul li{
+    width: 24px;
+    gap: 5px;
+    display: flex;
+    list-style: none;
+    padding-top: 14px;
+    font-weight: bold;
+}
+.heading{
+     width: 100%    ;
+    gap: 5px;
+    display: flex;
+    font-weight: bold;
+    padding: ;ding-top: 14px;
+    align-items: center;
+    font-size: 13px;
+}
+.bottom-links{
+    display:flex;
+    font-size: 10px;
+    gap: 13px;
+    position: absolute;
+    bottom: 0;
+    padding:10px;
+}
+.bottom-links a{
+    color: grey;
+}
+.library{
+    min-height: 70vh;
+    position: relative;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    background-color: #343434;
+}
+.header >*{
+    padding: 20px;
+    height: 30px;
+
+}
+.Spotifyplaylist{
+    padding: 15px;
+    
+}
+.card{
+    width: 130px;
+    padding: 10px;
+    background-color: #413f3f;
+    border-radius: 10px;
+    position: relative;
+}
+.card >*{
+    padding-top: 10px;
+}
+.card img{
+    width: 100%;
+    object-fit: contain;
+    
+}
+.cardContainer{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 30px;
+    overflow-y: scroll;
+    max-height: 70vh;
+}
+.play{
+    position:absolute;
+    top: 160px;
+    left: 100px;
+    opacity: 1;
+    transition: all 1s ease-out;
+}
+
+.Singinbtn{
+    background-color: black;
+    color: rgb(148, 146, 146);
+    font-weight: bold;
+    padding: 7px;
+    border-radius: 20px;
+}
+.Singinbtn:hover{
+    font-size: 1rem;
+    color: white
+}
+.loginbtn{
+     background-color: rgb(250, 248, 248);
+    color: rgb(35, 34, 34);
+    font-weight: bold;
+    padding: 7px;
+    border-radius: 20px;
+}
+.loginbtn:hover{
+    font-size: 1rem;
+    color: rgb(5, 5, 5)
+}
+.playbar{
+    position: absolute;
+    bottom: 0px;
+    background-color: rgb(70, 104, 19);
+    width: 100%;
+    padding: 10px;
+}
+.songsbuttons{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}

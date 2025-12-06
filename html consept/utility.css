@@ -1,0 +1,57 @@
+.border{
+    border: 2px solid red;
+    margin: 2px;
+}
+.flex{
+ display: flex;
+}
+.justify center{
+    justify-content: center;
+}
+.item center{
+    align-items: center;
+}
+.invert{
+    filter: invert(1);
+}
+.bg-black{
+    background-color: black;
+    color: white;
+}
+.bg-grey{
+    background-color: #252424;
+}
+.rounded{
+    border-radius: 7px;
+}
+.m-1{
+     margin: 3px;
+}
+.p-1{
+    padding: 10px;
+}
+
+
+/* For WebKit browsers (Chrome, Edge, Safari, Opera) */
+::-webkit-scrollbar {
+  width: 10px;           /* Scrollbar width */
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0d0d;   /* Track background */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3a3a3a;   /* Scroll handle */
+  border-radius: 10px;   /* Rounded edges */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;      /* Hover color */
+}
+
+/* For Firefox */
+* {
+  scrollbar-width: thin;        /* "auto" or "thin" */
+  scrollbar-color: #3a3a3a #0d0d0d; /* thumb color | track color */
+}
